@@ -22,19 +22,23 @@ I use GitHub to explore real codebases, experiment with decentralized-app patter
 
 ### DEXAG Contract Liquidity
 
-[View repository](https://<scrubbed-url-domain>/kingheath/DEXAG-Contract-Liquidity)
-
 A smart-contract learning project built around the DEX.AG API and proxy contract. Its `BuyAndSend.sol` flow finds an ETH-to-DAI trade, purchases the token through available decentralized exchanges, and sends it to a receiving address in one transaction.
 
 **Stack:** Solidity • JavaScript • Truffle • Web3 • Ethereum
 
+[View source](https://<scrubbed-url-domain>/kingheath/DEXAG-Contract-Liquidity) • [Open example](https://<scrubbed-url-domain>/kingheath/DEXAG-Contract-Liquidity/tree/master/example)
+
+> Demo materials are currently code-based. A verified hosted demo or original screenshot has not yet been published in this repository.
+
 ### My Token / Trust Wallet Token
 
-[View repository](https://<scrubbed-url-domain>/kingheath/mytoken-trustwallet-token)
-
-A token-focused workspace that I am developing into a documented portfolio project. The next steps are to add the contract source, token metadata, tests, deployment notes, and a clear security model.
+A token-focused workspace that I am developing into a documented portfolio project.
 
 **Focus:** ERC-20 • Token metadata • Smart-contract security • Deployment documentation
+
+[View source](https://<scrubbed-url-domain>/kingheath/mytoken-trustwallet-token)
+
+> A public UI demo is not shown yet because the repository does not currently include an application interface or screenshots.
 
 ## Open-Source Learning Labs
 
@@ -42,27 +46,43 @@ These repositories are forks I use to study established projects and development
 
 ### Web Maker
 
-[View repository](https://<scrubbed-url-domain>/kingheath/web-maker)
-
-An offline browser playground for web experiments. The codebase includes support for HTML, CSS, JavaScript, preprocessors, local saves, an inbuilt console, configurable layouts, and export workflows.
+An offline browser playground for experimenting with HTML, CSS, and JavaScript.
 
 **Technologies:** JavaScript • HTML • CSS • Babel • ESLint • Prettier
 
+[View source](https://<scrubbed-url-domain>/kingheath/web-maker) • [Launch upstream demo](https://<scrubbed-url-domain>)
+
+<div align="center">
+  <img src="https://<scrubbed-url-domain>/kingheath/web-maker/9d2af01b70dd75e358641198b9563b8dd728fc80/screenshots/ss1.png" alt="Web Maker editor screenshot" width="48%" />
+  <img src="https://<scrubbed-url-domain>/kingheath/web-maker/9d2af01b70dd75e358641198b9563b8dd728fc80/screenshots/ss2.png" alt="Web Maker preview screenshot" width="48%" />
+</div>
+
+<details>
+<summary>View more Web Maker screenshots</summary>
+<br />
+<div align="center">
+  <img src="https://<scrubbed-url-domain>/kingheath/web-maker/9d2af01b70dd75e358641198b9563b8dd728fc80/screenshots/ss3.png" alt="Web Maker feature screenshot 3" width="48%" />
+  <img src="https://<scrubbed-url-domain>/kingheath/web-maker/9d2af01b70dd75e358641198b9563b8dd728fc80/screenshots/ss4.png" alt="Web Maker feature screenshot 4" width="48%" />
+</div>
+</details>
+
+> The screenshots and hosted demo belong to the forked Web Maker project and are presented here as an open-source learning resource.
+
 ### GitHub Docs
 
-[View repository](https://<scrubbed-url-domain>/kingheath/docs-2)
-
-A fork of the public GitHub Docs codebase, which combines documentation content with a web application, automated tests, contribution tooling, and container-based development resources.
+A fork of the public GitHub Docs codebase for learning documentation architecture and contribution workflows.
 
 **Technologies:** JavaScript • TypeScript • Next.js • Markdown • Jest • Docker
 
+[View source](https://<scrubbed-url-domain>/kingheath/docs-2) • [View published documentation](https://<scrubbed-url-domain>)
+
 ### Git for Windows
 
-[View repository](https://<scrubbed-url-domain>/kingheath/git)
-
-A fork for studying Git's internals and its Windows-specific development ecosystem, including C source, shell tooling, tests, documentation, build configuration, and compatibility code.
+A fork for studying Git's internals and its Windows-specific development ecosystem.
 
 **Technologies:** C • Shell • Perl • Python • Git internals
+
+[View source](https://<scrubbed-url-domain>/kingheath/git) • [Visit Git for Windows](https://<scrubbed-url-domain>)
 
 ## Technical Interests
 
@@ -70,9 +90,10 @@ A fork for studying Git's internals and its Windows-specific development ecosyst
 
 ## Current Portfolio Roadmap
 
-- [ ] Publish a complete ERC-20 token implementation with tests
+- [ ] Publish a complete ERC-20 implementation with tests
+- [ ] Add an original DEXAG transaction-flow screenshot or short demo video
 - [ ] Document local setup and deployment for blockchain projects
-- [ ] Add screenshots or demos for user-facing projects
+- [ ] Create an original token dashboard or explorer demo
 - [ ] Record original changes made to each learning fork
 - [ ] Contribute fixes or documentation improvements upstream
 
