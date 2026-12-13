@@ -2,58 +2,79 @@
 
 # Clifton Sanders
 
-### Developer • Open-Source Learner • Blockchain Explorer
+### Web Development • Blockchain • Open Source
 
-I build, explore, and document projects across web development, developer tools, and blockchain.
+I use GitHub to explore real codebases, experiment with decentralized-app patterns, and strengthen my development workflow through hands-on projects.
 
 [![GitHub](https://<scrubbed-url-domain>/badge/GitHub-kingheath-181717?style=for-the-badge&logo=github)](https://<scrubbed-url-domain>/kingheath)
 [![Profile Views](https://<scrubbed-url-domain>/ghpvc/?username=kingheath&style=for-the-badge&color=0e75b6)](https://<scrubbed-url-domain>/kingheath)
 
 </div>
 
----
+## What I'm Working On
 
-## About Me
+- Exploring Ethereum, ERC-20 tokens, smart contracts, and decentralized exchange integrations
+- Learning modern web development through production-scale open-source codebases
+- Improving repository structure, documentation, testing, and Git workflows
+- Turning experiments and forks into focused, documented portfolio projects
 
-- Building practical projects and sharpening my software-development skills
-- Exploring blockchain, smart contracts, and decentralized applications
-- Learning from open-source code and contributing through forks and documentation
-- Focused on clearer documentation, maintainable repositories, and steady improvement
-- Open to collaboration and new opportunities
+## Featured Work
 
-## Portfolio
+### DEXAG Contract Liquidity
 
-### Token Project
+[View repository](https://<scrubbed-url-domain>/kingheath/DEXAG-Contract-Liquidity)
 
-**[mytoken-trustwallet-token](https://<scrubbed-url-domain>/kingheath/mytoken-trustwallet-token)**  
-A public token-focused project in my GitHub portfolio.
+A smart-contract learning project built around the DEX.AG API and proxy contract. Its `BuyAndSend.sol` flow finds an ETH-to-DAI trade, purchases the token through available decentralized exchanges, and sends it to a receiving address in one transaction.
 
-### Liquidity & Smart Contracts
+**Stack:** Solidity • JavaScript • Truffle • Web3 • Ethereum
 
-**[DEXAG-Contract-Liquidity](https://<scrubbed-url-domain>/kingheath/DEXAG-Contract-Liquidity)**  
-My fork for exploring contract liquidity and decentralized exchange concepts.
+### My Token / Trust Wallet Token
 
-### Documentation
+[View repository](https://<scrubbed-url-domain>/kingheath/mytoken-trustwallet-token)
 
-**[docs-2](https://<scrubbed-url-domain>/kingheath/docs-2)**  
-A fork of GitHub's open-source documentation repository for learning and contribution.
+A token-focused workspace that I am developing into a documented portfolio project. The next steps are to add the contract source, token metadata, tests, deployment notes, and a clear security model.
 
-### Frontend Playground
+**Focus:** ERC-20 • Token metadata • Smart-contract security • Deployment documentation
 
-**[web-maker](https://<scrubbed-url-domain>/kingheath/web-maker)**  
-A browser-based frontend playground for experimenting with HTML, CSS, and JavaScript.
+## Open-Source Learning Labs
+
+These repositories are forks I use to study established projects and development practices.
+
+### Web Maker
+
+[View repository](https://<scrubbed-url-domain>/kingheath/web-maker)
+
+An offline browser playground for web experiments. The codebase includes support for HTML, CSS, JavaScript, preprocessors, local saves, an inbuilt console, configurable layouts, and export workflows.
+
+**Technologies:** JavaScript • HTML • CSS • Babel • ESLint • Prettier
+
+### GitHub Docs
+
+[View repository](https://<scrubbed-url-domain>/kingheath/docs-2)
+
+A fork of the public GitHub Docs codebase, which combines documentation content with a web application, automated tests, contribution tooling, and container-based development resources.
+
+**Technologies:** JavaScript • TypeScript • Next.js • Markdown • Jest • Docker
 
 ### Git for Windows
 
-**[git](https://<scrubbed-url-domain>/kingheath/git)**  
-A fork of Git containing Windows-specific patches.
+[View repository](https://<scrubbed-url-domain>/kingheath/git)
 
-## Areas of Interest
+A fork for studying Git's internals and its Windows-specific development ecosystem, including C source, shell tooling, tests, documentation, build configuration, and compatibility code.
 
-```text
-Web Development      Developer Tools      Open Source
-Blockchain           Smart Contracts      Documentation
-```
+**Technologies:** C • Shell • Perl • Python • Git internals
+
+## Technical Interests
+
+`JavaScript` `HTML` `CSS` `Solidity` `Web3` `Truffle` `Git` `Markdown` `Open Source`
+
+## Current Portfolio Roadmap
+
+- [ ] Publish a complete ERC-20 token implementation with tests
+- [ ] Document local setup and deployment for blockchain projects
+- [ ] Add screenshots or demos for user-facing projects
+- [ ] Record original changes made to each learning fork
+- [ ] Contribute fixes or documentation improvements upstream
 
 ## GitHub Activity
 
@@ -65,13 +86,13 @@ Blockchain           Smart Contracts      Documentation
 
 </div>
 
-## Let's Connect
+## Connect
 
-I'm interested in learning, collaborating, and contributing to useful projects. Browse my repositories, open an issue, or start a discussion on a project that interests you.
+I'm building my portfolio in public and welcome thoughtful collaboration around web development, blockchain, documentation, and open source.
 
 <div align="center">
 
-[Explore My Repositories](https://<scrubbed-url-domain>/kingheath?tab=repositories)
+[Explore all repositories](https://<scrubbed-url-domain>/kingheath?tab=repositories)
 
 _Always learning. Always building. Always improving._
 
